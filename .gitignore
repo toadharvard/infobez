@@ -1,0 +1,39 @@
+# Игнорировать системные файлы macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Игнорировать папки IDE
+.idea/
+.vscode/
+
+# Игнорировать артефакты компиляции C/C++
+*.o
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Игнорировать артефакты Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+
+# Игнорировать временные файлы и логи
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Игнорировать специфичные файлы для AFL
+lab4-fuzzing/4.1-afl/in_vuln/
+lab4-fuzzing/4.1-afl/out_vuln/
+lab4-fuzzing/4.1-afl/in_curl/
+lab4-fuzzing/4.1-afl/out_curl/
+lab4-fuzzing/4.1-afl/vuln_asan
+lab4-fuzzing/4.1-afl/path_san

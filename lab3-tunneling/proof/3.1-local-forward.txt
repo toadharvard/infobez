@@ -1,0 +1,45 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Directory listing for /</title>
+</head>
+<body>
+<h1>Directory listing for /</h1>
+<hr>
+<ul>
+<li><a href="3D%20Objects/">3D Objects/</a></li>
+<li><a href="ansel/">ansel/</a></li>
+<li><a href="AppData/">AppData/</a></li>
+<li><a href="Application%20Data/">Application Data/</a></li>
+<li><a href="Contacts/">Contacts/</a></li>
+<li><a href="Cookies/">Cookies/</a></li>
+<li><a href="Desktop/">Desktop/</a></li>
+<li><a href="Documents/">Documents/</a></li>
+<li><a href="Downloads/">Downloads/</a></li>
+<li><a href="Favorites/">Favorites/</a></li>
+<li><a href="Links/">Links/</a></li>
+<li><a href="Local%20Settings/">Local Settings/</a></li>
+<li><a href="Music/">Music/</a></li>
+<li><a href="NetHood/">NetHood/</a></li>
+<li><a href="ntuser.dat">ntuser.dat</a></li>
+<li><a href="ntuser.dat.log1">ntuser.dat.log1</a></li>
+<li><a href="ntuser.dat.log2">ntuser.dat.log2</a></li>
+<li><a href="NTUSER.DAT%7B53b39e88-18c4-11ea-a811-000d3aa4692b%7D.TM.blf">NTUSER.DAT{53b39e88-18c4-11ea-a811-000d3aa4692b}.TM.blf</a></li>
+<li><a href="NTUSER.DAT%7B53b39e88-18c4-11ea-a811-000d3aa4692b%7D.TMContainer00000000000000000001.regtrans-ms">NTUSER.DAT{53b39e88-18c4-11ea-a811-000d3aa4692b}.TMContainer00000000000000000001.regtrans-ms</a></li>
+<li><a href="NTUSER.DAT%7B53b39e88-18c4-11ea-a811-000d3aa4692b%7D.TMContainer00000000000000000002.regtrans-ms">NTUSER.DAT{53b39e88-18c4-11ea-a811-000d3aa4692b}.TMContainer00000000000000000002.regtrans-ms</a></li>
+<li><a href="ntuser.dat%7B7ae827a2-e4c2-11f0-a592-a8a159367da4%7D.TM.blf">ntuser.dat{7ae827a2-e4c2-11f0-a592-a8a159367da4}.TM.blf</a></li>
+<li><a href="ntuser.dat%7B7ae827a2-e4c2-11f0-a592-a8a159367da4%7D.TMContainer00000000000000000001.regtrans-ms">ntuser.dat{7ae827a2-e4c2-11f0-a592-a8a159367da4}.TMContainer00000000000000000001.regtrans-ms</a></li>
+<li><a href="ntuser.dat%7B7ae827a2-e4c2-11f0-a592-a8a159367da4%7D.TMContainer00000000000000000002.regtrans-ms">ntuser.dat{7ae827a2-e4c2-11f0-a592-a8a159367da4}.TMContainer00000000000000000002.regtrans-ms</a></li>
+<li><a href="ntuser.ini">ntuser.ini</a></li>
+<li><a href="OneDrive/">OneDrive/</a></li>
+<li><a href="Pictures/">Pictures/</a></li>
+<li><a href="PrintHood/">PrintHood/</a></li>
+<li><a href="Recent/">Recent/</a></li>
+<li><a href="Saved%20Games/">Saved Games/</a></li>
+<li><a href="Searches/">Searches/</a></li>
+<li><a href="SendTo/">SendTo/</a></li>
+</ul>
+<hr>
+</body>
+</html>

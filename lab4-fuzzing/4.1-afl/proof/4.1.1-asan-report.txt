@@ -1,0 +1,51 @@
+=== ASAN REPORT FOR vuln.c CRASH ===
+=================================================================
+==11==ERROR: AddressSanitizer: stack-buffer-overflow on address 0xffff9f200040 at pc 0xaaaae5441764 bp 0xffffe6b0f300 sp 0xffffe6b0eaf0
+WRITE of size 57 at 0xffff9f200040 thread T0
+    #0 0xaaaae5441760 in read (/work/vuln_asan+0x51760) (BuildId: 50ccd3d704b790f542e2d802cd3108e790da1c09)
+    #1 0xaaaae55074b8 in main /work/vuln.c:7:17
+    #2 0xffffa11984c0  (/lib/aarch64-linux-gnu/libc.so.6+0x284c0) (BuildId: d5ef86dde36cbd3289566cf5098226035d76f2e1)
+    #3 0xffffa1198594 in __libc_start_main (/lib/aarch64-linux-gnu/libc.so.6+0x28594) (BuildId: d5ef86dde36cbd3289566cf5098226035d76f2e1)
+    #4 0xaaaae542526c in _start (/work/vuln_asan+0x3526c) (BuildId: 50ccd3d704b790f542e2d802cd3108e790da1c09)
+
+Address 0xffff9f200040 is located in stack of thread T0 at offset 64 in frame
+    #0 0xaaaae5507328 in main /work/vuln.c:4
+
+  This frame has 1 object(s):
+    [32, 64) 'buf' (line 5) <== Memory access at offset 64 overflows this variable
+HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
+      (longjmp and C++ exceptions *are* supported)
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/work/vuln_asan+0x51760) (BuildId: 50ccd3d704b790f542e2d802cd3108e790da1c09) in read
+Shadow bytes around the buggy address:
+  0xffff9f1ffd80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0xffff9f1ffe00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0xffff9f1ffe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0xffff9f1fff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0xffff9f1fff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0xffff9f200000: f1 f1 f1 f1 00 00 00 00[f3]f3 f3 f3 00 00 00 00
+  0xffff9f200080: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0xffff9f200100: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0xffff9f200180: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0xffff9f200200: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0xffff9f200280: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==11==ABORTING
+=== END ===

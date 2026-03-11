@@ -1,0 +1,73 @@
+hashcat (v7.1.2) starting
+
+Initializing bridges. Please be patient...Initialized bridgesInitializing backend runtimes. Please be patient...Initialized backend runtimesInitializing backend devices. Please be patient...Initialized backend devicesMETAL API (Metal 368.12)
+========================
+* Device #01: Apple M3 Pro, skipped
+
+OpenCL API (OpenCL 1.2 (Apr 18 2025 21:46:03)) - Platform #1 [Apple]
+====================================================================
+* Device #02: Apple M3 Pro, GPU, 13824/27648 MB (2592 MB allocatable), 18MCU
+
+Minimum password length supported by kernel: 0
+Maximum password length supported by kernel: 256
+Minimum salt length supported by kernel: 0
+Maximum salt length supported by kernel: 256
+
+Counting lines in /Users/toadharvard/ws/infobez/lab4-fuzzing/4.2-smb-relay/proof/hash.txt. Please be patient...Counted lines in /Users/toadharvard/ws/infobez/lab4-fuzzing/4.2-smb-relay/proof/hash.txtParsed Hashes: 1/1 (100.00%)Parsed Hashes: 1/1 (100.00%)Sorting hashes. Please be patient...Sorted hashesRemoving duplicate hashes. Please be patient...Removed duplicate hashesSorting salts. Please be patient...Sorted saltsComparing hashes with potfile entries. Please be patient...Compared hashes with potfile entriesGenerating bitmap tables...Generated bitmap tablesHashes: 1 digests; 1 unique digests, 1 unique salts
+Bitmaps: 16 bits, 65536 entries, 0x0000ffff mask, 262144 bytes, 5/13 rotates
+Rules: 1
+
+Optimizers applied:
+* Zero-Byte
+* Not-Iterated
+* Single-Hash
+* Single-Salt
+
+ATTENTION! Pure (unoptimized) backend kernels selected.
+Pure kernels can crack longer passwords, but drastically reduce performance.
+If you want to switch to optimized kernels, append -O to your commandline.
+See the above message to find out about the exact limits.
+
+Watchdog: Temperature abort trigger set to 100c
+
+Initializing bridge salts. Please be patient...Initialized bridge saltsInitializing device kernels and memory. Please be patient...Initializing backend runtime for device #2. Please be patient...Initialized backend runtime for device #2Host memory allocated for this attack: 828 MB (13552 MB free)
+
+Initialized device kernels and memoryStarting self-test. Please be patient...Finished self-testDictionary cache built:
+* Filename..: /Users/toadharvard/ws/infobez/lab4-fuzzing/4.2-smb-relay/proof/dict.txt
+* Passwords.: 7
+* Bytes.....: 44
+* Keyspace..: 7
+* Runtime...: 0 secs
+
+Starting autotune. Please be patient...Finished autotune                                                          The wordlist or mask that you are using is too small.
+This means that hashcat cannot use the full parallel power of your device(s).
+Hashcat is expecting at least 589824 base words but only got 0.0% of that.
+Unless you supply more work, your cracking speed will drop.
+For tips on supplying more work, see: https://hashcat.net/faq/morework
+
+                                                          [s]tatus [p]ause [b]ypass [c]heckpoint [f]inish [q]uit =>                                                           Approaching final keyspace - workload adjusted.
+
+пк::DESKTOP-428414A:6c22bf079699f7c6:a90d1ddca1256e7c08b0151f85724e8d:01010000000000000095e40c71b1dc01f5b1212bfd632c0c00000000020008004100440054004a0001001e00570049004e002d00330030005500540041005600460043004c005900420004003400570049004e002d00330030005500540041005600460043004c00590042002e004100440054004a002e004c004f00430041004c00030014004100440054004a002e004c004f00430041004c00050014004100440054004a002e004c004f00430041004c00070008000095e40c71b1dc0106000400020000000800300030000000000000000000000000300000a10770f7c773329f0aa6b0f40d6a21310abca94d20441854bef64fc9b2f17baf0a001000000000000000000000000000000000000900240063006900660073002f003100390032002e003100360038002e0030002e003100350034000000000000000000:123
+
+Session..........: hashcat
+Status...........: Cracked
+Hash.Mode........: 5600 (NetNTLMv2)
+Hash.Target......: пк::DESKTOP-428414A:6c22bf079699f7c6:a90d1ddca125...000000
+Time.Started.....: Wed Mar 11 19:15:18 2026 (0 secs)
+Time.Estimated...: Wed Mar 11 19:15:18 2026 (0 secs)
+Kernel.Feature...: Pure Kernel (password length 0-256 bytes)
+Guess.Base.......: File (/Users/toadharvard/ws/infobez/lab4-fuzzing/4.2-smb-relay/proof/dict.txt)
+Guess.Queue......: 1/1 (100.00%)
+Speed.#02........:     1002 H/s (0.02ms) @ Accel:1024 Loops:1 Thr:32 Vec:1
+Recovered........: 1/1 (100.00%) Digests (total), 1/1 (100.00%) Digests (new)
+Progress.........: 1/7 (14.28%)
+Rejected.........: 0/7 (0.00%)
+Restore.Point....: 0/7 (0.00%)
+Restore.Sub.#02..: Salt:0 Amplifier:0-1 Iteration:0-1
+Candidate.Engine.: Device Generator
+Candidates.#02...: 123 -> 123
+Hardware.Mon.SMC.: Fan0: 25%, Fan1: 25%
+Hardware.Mon.#02.: Util: 99% Pwr:28542mW
+
+Started: Wed Mar 11 19:15:09 2026
+Stopped: Wed Mar 11 19:15:18 2026

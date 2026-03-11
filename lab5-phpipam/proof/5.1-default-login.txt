@@ -1,0 +1,16 @@
+=== 5.1 — Вход с дефолтным паролем Admin/ipamadmin ===
+
+POST http://localhost:10011/app/login/login_check.php
+Data: ipamusername=Admin&ipampassword=ipamadmin
+
+Response:
+<div class='alert alert-success'>Login successful</div>
+
+Dashboard page (logged in):
+		<meta name="title" content="phpipam IP address management Dashboard">
+		<title>phpipam IP address management Dashboard</title>
+	             Dashboard	            </p>
+	<a href="/index.php?page=tools&section=user-menu">Hi, phpIPAM Admin</a><br>
+	<span class="info">Logged in as  &nbsp;Administrator</span><br>
+			<div id='dashboard' class='container'>
+		In case of problems please contact <a href="mailto:admin@domain.local">Sysadmin</a>	</td>

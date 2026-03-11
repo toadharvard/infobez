@@ -1,0 +1,6 @@
+total 24
+drwx------@  5 toadharvard  staff  160 Mar 11 18:20 .
+drwx------@ 13 toadharvard  staff  416 Mar 11 18:20 ..
+-rw-------@  1 toadharvard  staff  541 Mar 11 18:20 README.txt
+-rw-------@  1 toadharvard  staff    4 Mar 11 18:20 id:000000,sig:06,src:000000,time:213,execs:227,op:havoc,rep:4
+-rw-------@  1 toadharvard  staff    1 Mar 11 18:20 id:000001,sig:06,src:000001,time:1106,execs:1081,op:havoc,rep:1

